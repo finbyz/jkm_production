@@ -1,0 +1,33 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2024-08-18 09:37:36.571160",
+ "disabled": 1,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2024-10-23 09:50:47.205232",
+ "modified_by": "Administrator",
+ "module": "JKM Production",
+ "name": "JKM analytics",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Supplier Quotation",
+ "report_name": "JKM analytics",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Sales User"
+  },
+  {
+   "role": "Sales Manager"
+  },
+  {
+   "role": "Sales JKM"
+  }
+ ],
+ "timeout": 0
+}
